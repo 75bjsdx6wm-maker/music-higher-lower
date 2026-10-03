@@ -14,7 +14,7 @@ const dailyData: Record<string, any[]> = {
     { t: "Pablo Honey", a: "Radiohead", i: "https://cdn.sonemic.net/i/600/w/dcad45f27bd983c2c52e685aea2b665f/2354834/radiohead-pablo-honey-Cover-Art.jpg", s: 2.72, b: false },
     { t: "Homogenic", a: "Bjork", i: "https://cdn.sonemic.net/i/75/w/0419eea5ad674bfcc413a5f756c3672c/8697079", s: 4.16, b: true }
   ],
-  "2026-11-04": [
+  "2026-10-04": [
     { t: "Led Zeppelin", a: "Led Zeppelin", i: "https://cdn.sonemic.net/i/600/w/f54ae3eaca2f8414dfaaa0398a46e487/12175741/led-zeppelin-led-zeppelin-Cover-Art.jpg", s: 3.92, b: true },
     { t: "The Velvet Rope", a: "Janet Jackson", i: "https://cdn.sonemic.net/i/600/w/93918eb7b706d315464980b9cb67d504/8013977/janet-the-velvet-rope-Cover-Art.jpg", s: 4.06, b: true },
     { t: "÷ [Divide]", a: "Ed Sheeran", i: "https://cdn.sonemic.net/i/600/w/7de71023e2fadd6e57754f83aaef2155/6459746/ed-sheeran-divide-Cover-Art.jpg", s: 1.75, b: false },
